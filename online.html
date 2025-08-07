@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Poll App</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .poll-container {
+      background: white;
+      padding: 30px;
+      border-radius: 8px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      cursor: pointer;
+    }
+
+    input[type="submit"] {
+      background-color: #007BFF;
+      color: white;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="poll-container">
+    <h2>Which is your favorite programming language?</h2>
+    <form action="#" method="POST">
+      <label>
+        <input type="radio" name="language" value="JavaScript" required>
+        JavaScript
+      </label>
+      <label>
+        <input type="radio" name="language" value="Python">
+        Python
+      </label>
+      <label>
+        <input type="radio" name="language" value="Java">
+        Java
+      </label>
+      <label>
+        <input type="radio" name="language" value="C++">
+        C++
+      </label>
+      <br>
+      <input type="submit" value="Vote">
+    </form>
+  </div>
+
+</body>
+</html>
